@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about-page">
+  <div id="header"></div>
+
+  <main>
+    <h1>About Us</h1>
+    <h2>What We Do</h2>
+    <p>We aren't just a print shop; we’re a destination for everything visual and tactile.</p>
+    <ul>
+      <li><strong>Professional Printing & Xerox:</strong> High-speed, high-definition services for documents, presentations, and marketing materials.</li>
+      <li><strong>Custom Picture Frames:</strong> A wide selection of styles to protect and showcase your favorite art and photography.</li>
+      <li><strong>Premium Photo Albums:</strong> Beautifully bound archives to keep your family’s history organized and accessible.</li>
+      <li><strong>Specialty Gifts:</strong> Personalizing your images into lasting keepsakes.</li>
+    </ul>
+    <h2>Why Choose Us?</h2>
+    <p>"Quality is in the details." We combine state-of-the-art printing technology with an old-school commitment to customer service. Whether it’s a single photocopy or a gallery-wall project, we treat every job with the same level of care.</p>
+  </main>
+
+  <div id="footer"></div>
+
+  <script>
+    async function loadComponent(id, file) {
+      const response = await fetch(file);
+      const content = await response.text();
+      document.getElementById(id).innerHTML = content;
+    }
+
+    loadComponent("header", "header.html");
+    loadComponent("footer", "footer.html");
+  </script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+}
+
+/* Home page specific background */
+body.home {
+  /*
+    1. Add your image to the 'images' folder.
+    2. Replace 'your-image.jpg' with your file's name.
+  */
+  background-image: url('../images/image1.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* Optional: keeps the background fixed while scrolling */
+}
+
+/* Contact page specific background */
+body.contact-page {
+  /*
+    1. Find a background image on Canva or a stock photo site.
+    2. Save it in your 'images' folder.
+    3. Replace 'contact-background.jpg' with your file's name.
+  */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/contact-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* About page specific background */
+body.about-page {
+  /*
+    1. Add your image to the 'images' folder.
+    2. Replace 'about-background.jpg' with your file's name.
+  */
+  background-image: url('../images/image0.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Header */
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Montserrat', sans-serif;
+}
+
+header .logo {
+  height: 40px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid white;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #333;
+}
+
+/* Main */
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+
+
+h1 {
+  color: darkblue;
+  /* Stylish 3D lettering effect */
+  text-shadow: 1px 1px 0 #777,
+               2px 2px 0 #777,
+               3px 3px 0 #777,
+               4px 4px 6px rgba(0,0,0,0.4);
+}
+
+h2 {
+  font-size: 1.8em;
+}
+
+/* Add a background to the main content on the home page for readability */
+body.home main {
+  background-color: rgba(255, 255, 255, 0.85); /* Semi-transparent white */
+  border-radius: 15px;
+  display: inline-block; /* Shrink to content size */
+}
+
+/* Add a background to the main content on the contact page for readability */
+body.contact-page main {
+  background-color: rgba(255, 255, 255, 0.85); /* Semi-transparent white */
+  border-radius: 15px;
+  display: inline-block; /* Shrink to content size */
+}
+
+/* Add a background to the main content on the about page for readability */
+body.about-page main {
+  background-color: rgba(255, 255, 255, 0.85); /* Semi-transparent white */
+  border-radius: 15px;
+  display: inline-block; /* Shrink to content size */
+}
+
+main p, main ul {
+  max-width: 70ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+main ul li {
+  margin-bottom: 0.5em;
+}
+
+/* Footer */
+html, body {
+  height: 100%;       /* make page take full height */
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;            /* pushes footer down */
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Action Buttons */
+.action-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.action-buttons button {
+  padding: 5px 7px;
+  font-size: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}

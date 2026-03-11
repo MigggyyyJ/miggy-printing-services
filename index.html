@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+  <div id="header"></div>
+
+  <main>
+    <h1>Miggy's Printing Services</h1>
+    <p>At Miggy's Printing Services, we bridge the gap between digital convenience and tangible quality. From crisp professional prints to the handcrafted frames that turn a house into a home, we provide a full suite of services designed to make your best moments—and your best work—last forever.</p>
+  </main>
+
+  <div id="footer"></div>
+
+  <!-- Link external JS file -->
+  <script src="js/script.js"></script>
+  <script>
+    // Load header & footer
+    async function loadComponent(id, file) {
+      const response = await fetch(file);
+      const content = await response.text();
+      document.getElementById(id).innerHTML = content;
+    }
+    loadComponent("header", "header.html");
+    loadComponent("footer", "footer.html");
+  </script>
+
+  <!-- Action Buttons -->
+  <div class="action-buttons">
+    <button onclick="changeColor()">Change Title Color</button>
+  </div>
+</body>
+</html>
